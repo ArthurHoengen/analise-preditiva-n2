@@ -1,0 +1,10 @@
+{
+  "extraction_time": "2025-10-27T18:28:09.979698",
+  "records_extracted": 731,
+  "records_transformed": 731,
+  "records_loaded": 731,
+  "issues_found": [
+    "Valores ausentes encontrados: 14",
+    "Outliers detectados: 6 (0.82%)"
+  ]
+}

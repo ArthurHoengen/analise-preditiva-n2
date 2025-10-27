@@ -1,0 +1,49 @@
+# Core Data Science Libraries
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Time Series and Statistical Modeling
+statsmodels>=0.14.0
+
+# Machine Learning
+scikit-learn>=1.2.0
+
+# Scientific Computing
+scipy>=1.10.0
+
+# Jupyter Notebooks
+jupyter>=1.0.0
+notebook>=6.5.0
+ipython>=8.0.0
+
+# Utilities
+python-dateutil>=2.8.0
+pytz>=2022.0
+
+# Optional: Performance (uncomment if needed)
+# numba>=0.56.0
+# dask>=2022.0.0
+
+# Optional: Advanced Time Series (uncomment if needed)
+# prophet>=1.1.0
+# pmdarima>=2.0.0
+
+# Optional: Database Connectors (uncomment if needed)
+# psycopg2-binary>=2.9.0  # PostgreSQL
+# pymysql>=1.0.0          # MySQL
+# sqlalchemy>=2.0.0       # SQL ORM
+
+# Optional: Cloud Storage (uncomment if needed)
+# boto3>=1.26.0           # AWS S3
+# azure-storage-blob>=12.0.0  # Azure Blob Storage
+
+# Development Dependencies (uncomment for development)
+# pytest>=7.2.0
+# pytest-cov>=4.0.0
+# black>=23.0.0
+# pylint>=2.16.0
+# mypy>=1.0.0
